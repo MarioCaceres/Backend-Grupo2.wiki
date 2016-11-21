@@ -3,8 +3,8 @@
 - [**JDK8**](https://github.com/MarioCaceres/Backend-Grupo2/wiki/_new#jdk8)  
 - [**Gradle**](https://github.com/MarioCaceres/Backend-Grupo2/wiki/_new#gradle-httpgradleorggradle-download)
 - [**Maven**](https://github.com/MarioCaceres/Backend-Grupo2/wiki/_new#maven-httpsmavenapacheorgdownloadcgi)
-- [**Glassfish**](https://github.com/MarioCaceres/Backend-Grupo2/wiki/_new#glassfish-1)
-- [**Eclipse**](https://github.com/MarioCaceres/Backend-Grupo2/wiki/_new#eclipse-1)
+- [**Glassfish**](https://github.com/MarioCaceres/Backend-Grupo2/wiki/Manual-de-usuario/_edit#glassfish)
+- [**Eclipse**](https://github.com/MarioCaceres/Backend-Grupo2/wiki/Manual-de-usuario/_edit#eclipse-1)
 - [**Mongo DB**](https://github.com/MarioCaceres/Backend-Grupo2/wiki/_new#mongodb)
 
 
