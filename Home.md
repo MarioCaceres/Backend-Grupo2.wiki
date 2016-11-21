@@ -17,7 +17,7 @@ Profesores:
 
 Aqui encontrará información relevante para el desarrollo, instalación y pruebas del trabajo realizado.
 - [**Enunciado**] (https://github.com/MarioCaceres/Backend-Grupo2/wiki/Enunciado)
-- [**Motivación**](https://github.com/MarioCaceres/Backend-Grupo2/wiki/Motivacion)
+- [**Motivación**](https://github.com/MarioCaceres/Backend-Grupo2/wiki/Motivación)
 - [**Manual de usuario**](https://github.com/MarioCaceres/Backend-Grupo2/wiki/Manual-de-usuario)
 - [**Código Back End**](https://github.com/MarioCaceres/Backend-Grupo2)
 - [**Código Front End**](https://github.com/javieratorresm/angular)
