@@ -16,6 +16,6 @@ Profesores:
     - Rodrigo Vasquez.
 
 Aqui encontrará información relevante para el desarrollo, instalación y pruebas del trabajo realizado.
-- [*Enunciado*] (https://github.com/MarioCaceres/Backend-Grupo2/wiki/Enunciado)
+- [**Enunciado**] (https://github.com/MarioCaceres/Backend-Grupo2/wiki/Enunciado)
 - [**Motivación**](https://github.com/MarioCaceres/Backend-Grupo2/wiki/Motivacion)
 - [**Manual de usuario**](https://github.com/MarioCaceres/Backend-Grupo2/wiki/Manual-de-usuario)
