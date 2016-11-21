@@ -11,6 +11,7 @@ Integrantes:
     - Javiera Torres.
 		
 Profesores: 
+
     - Mauricio Marin
     - Rodrigo Vasquez.
 
