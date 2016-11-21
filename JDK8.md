@@ -1,4 +1,4 @@
-###   JDK8
+![](http://store.modelio.org/images/sobipro/entries/109/thumb_ramc-java.png)
 - En el siguiente enlace descargar JDK8:  
 <http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html>
 - Descomprimir en la ubicación de su preferencia.
