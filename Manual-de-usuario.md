@@ -1,6 +1,6 @@
 # Manual de usuario
 
-Configuración del ambiente de desarrollo.  
+Configuración del ambiente de desarrollo BackEnd.  
 - [**JDK8**](https://github.com/MarioCaceres/Backend-Grupo2/wiki/JDK8#jdk8)  
 - [**Gradle**](https://github.com/MarioCaceres/Backend-Grupo2/wiki/Gradle#gradle)
 - [**Maven**](https://github.com/MarioCaceres/Backend-Grupo2/wiki/Maven#maven)
