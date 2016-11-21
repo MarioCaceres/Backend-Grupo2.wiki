@@ -1,9 +1,3 @@
-Integrantes:
+La visión del producto es del siguiente tipo, para usuarios de servicios móviles, quienes presenten la necesidad de informarse acerca del tipo y calidad del servicio de las compañías presentamos el “Observatorio de Servicios Móviles”, una aplicación web que permite comparar entre las compañías de servicios móviles más grandes del mercado, entiéndase Claro, Movistar, Entel y WOM, los servicios ofrecidos según localidad.
 
-    - Mario Cáceres
-    - Sebastián Cerda
-    - Nicolás Muñoz
-    - Vanessa Saez
-    - Javiera Torres.
-		
-Profesores:  Mauricio Marin, Rodrigo Vasquez.
+![](http://puu.sh/spc8S/3315b8d8e1.jpg)
