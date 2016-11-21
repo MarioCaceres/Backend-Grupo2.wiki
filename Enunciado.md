@@ -1,4 +1,5 @@
 El proyecto tiene como objetivo utilizar los distintos tipos de base de dato:
+
     - Bases de datos de texto
     - Bases de datos geo-espaciales
     - Bases de datos de grafos
