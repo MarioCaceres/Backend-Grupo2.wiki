@@ -8,15 +8,5 @@
 - [**Mongo DB**](https://github.com/MarioCaceres/Backend-Grupo2/wiki/MongoDB#mongodb)
 
 
-##  Glassfish
-<https://glassfish.java.net/download-archive.html>
-
-
-
-
-
-###   Gradle <http://gradle.org/gradle-download/>
-###  Maven <https://maven.apache.org/download.cgi>
-
 
 
